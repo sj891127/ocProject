@@ -1,0 +1,158 @@
+PODS:
+  - AFNetworking (4.0.1):
+    - AFNetworking/NSURLSession (= 4.0.1)
+    - AFNetworking/Reachability (= 4.0.1)
+    - AFNetworking/Security (= 4.0.1)
+    - AFNetworking/Serialization (= 4.0.1)
+    - AFNetworking/UIKit (= 4.0.1)
+  - AFNetworking/NSURLSession (4.0.1):
+    - AFNetworking/Reachability
+    - AFNetworking/Security
+    - AFNetworking/Serialization
+  - AFNetworking/Reachability (4.0.1)
+  - AFNetworking/Security (4.0.1)
+  - AFNetworking/Serialization (4.0.1)
+  - AFNetworking/UIKit (4.0.1):
+    - AFNetworking/NSURLSession
+  - AliyunOSSiOS (2.10.9)
+  - Bugly (2.5.90)
+  - CocoaLumberjack (3.7.2):
+    - CocoaLumberjack/Core (= 3.7.2)
+  - CocoaLumberjack/Core (3.7.2)
+  - CommomKit (0.0.1)
+  - Flutter (1.0.0)
+  - flutter_app (0.0.1):
+    - Flutter
+  - flutter_boost (0.0.2):
+    - Flutter
+  - FlutterPluginRegistrant (0.0.1):
+    - Flutter
+    - flutter_boost
+    - path_provider
+  - GTSDK (2.5.6.0)
+  - HappyDNS (0.3.17)
+  - IQKeyboardManager (6.5.6)
+  - Masonry (1.1.0)
+  - MBProgressHUD (1.2.0)
+  - MJRefresh (3.5.0)
+  - path_provider (0.0.1):
+    - Flutter
+  - Qiniu (8.2.1):
+    - HappyDNS (~> 0.3.17)
+  - ReactiveObjC (3.1.1)
+  - SDWebImage (5.11.1):
+    - SDWebImage/Core (= 5.11.1)
+  - SDWebImage/Core (5.11.1)
+  - Toast (4.0.0)
+  - TZImagePickerController (3.6.0)
+  - UMAPM (1.2.1)
+  - UMCCommon (7.2.8):
+    - UMAPM
+    - UMDevice
+  - UMCShare/Core (6.10.2):
+    - UMCCommon
+  - UMCShare/Social/ReducedWeChat (6.10.2):
+    - UMCCommon
+    - UMCShare/Core
+  - UMCShare/Social/WeChat (6.10.2):
+    - UMCCommon
+    - UMCShare/Core
+    - UMCShare/Social/ReducedWeChat
+  - UMDevice (1.2.0)
+  - YYKit (1.0.9):
+    - YYKit/no-arc (= 1.0.9)
+  - YYKit/no-arc (1.0.9)
+
+DEPENDENCIES:
+  - AFNetworking
+  - AliyunOSSiOS
+  - Bugly
+  - CocoaLumberjack
+  - CommomKit (from `../CommomKit`)
+  - Flutter (from `../flutter_app/.ios/Flutter/engine`)
+  - flutter_app (from `../flutter_app/.ios/Flutter`)
+  - flutter_boost (from `../flutter_app/.ios/Flutter/.symlinks/flutter_boost/ios`)
+  - FlutterPluginRegistrant (from `../flutter_app/.ios/Flutter/FlutterPluginRegistrant`)
+  - GTSDK
+  - IQKeyboardManager
+  - Masonry
+  - MBProgressHUD
+  - MJRefresh
+  - path_provider (from `../flutter_app/.ios/Flutter/.symlinks/path_provider/ios`)
+  - Qiniu
+  - ReactiveObjC
+  - SDWebImage
+  - Toast
+  - TZImagePickerController
+  - UMCCommon
+  - UMCShare/Social/WeChat
+  - YYKit
+
+SPEC REPOS:
+  trunk:
+    - AFNetworking
+    - AliyunOSSiOS
+    - Bugly
+    - CocoaLumberjack
+    - GTSDK
+    - HappyDNS
+    - IQKeyboardManager
+    - Masonry
+    - MBProgressHUD
+    - MJRefresh
+    - Qiniu
+    - ReactiveObjC
+    - SDWebImage
+    - Toast
+    - TZImagePickerController
+    - UMAPM
+    - UMCCommon
+    - UMCShare
+    - UMDevice
+    - YYKit
+
+EXTERNAL SOURCES:
+  CommomKit:
+    :path: "../CommomKit"
+  Flutter:
+    :path: "../flutter_app/.ios/Flutter/engine"
+  flutter_app:
+    :path: "../flutter_app/.ios/Flutter"
+  flutter_boost:
+    :path: "../flutter_app/.ios/Flutter/.symlinks/flutter_boost/ios"
+  FlutterPluginRegistrant:
+    :path: "../flutter_app/.ios/Flutter/FlutterPluginRegistrant"
+  path_provider:
+    :path: "../flutter_app/.ios/Flutter/.symlinks/path_provider/ios"
+
+SPEC CHECKSUMS:
+  AFNetworking: 7864c38297c79aaca1500c33288e429c3451fdce
+  AliyunOSSiOS: 13173e9eaf05d3816315319876025de3028ea31d
+  Bugly: 88bc32c0acc6fef7b74d610f0319ee7560d6b9fe
+  CocoaLumberjack: b7e05132ff94f6ae4dfa9d5bce9141893a21d9da
+  CommomKit: 332017aacc04019d1e4754967ba3300c1797a021
+  Flutter: 0e3d915762c693b495b44d77113d4970485de6ec
+  flutter_app: 5d123693193176bac8c47bea2f9632d44e28f518
+  flutter_boost: a7cfa776b75329d5e7d101d0cd33e75042bcde69
+  FlutterPluginRegistrant: 431fdca3c615f74e9302faaab6239b9771b058e4
+  GTSDK: 9ba537960099514adc1f66b475712f890bfc6e65
+  HappyDNS: 848ef73e24f2b0e2752064223ce2dc0dd88900ea
+  IQKeyboardManager: 2a6e97afdafc7becf0cb17a9a8d795e3a980717f
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  MBProgressHUD: 3ee5efcc380f6a79a7cc9b363dd669c5e1ae7406
+  MJRefresh: 6afc955813966afb08305477dd7a0d9ad5e79a16
+  path_provider: abfe2b5c733d04e238b0d8691db0cfd63a27a93c
+  Qiniu: c598ee0f02eaea9dff6cd7d94f929fb90b59bd5e
+  ReactiveObjC: 011caa393aa0383245f2dcf9bf02e86b80b36040
+  SDWebImage: a7f831e1a65eb5e285e3fb046a23fcfbf08e696d
+  Toast: 91b396c56ee72a5790816f40d3a94dd357abc196
+  TZImagePickerController: a37d7eec87c54436e896a67947033ad2178d498b
+  UMAPM: 58a98390bbb593b9d008f16a403ecd6c550229fd
+  UMCCommon: e009dc757d88ce37774f612291d6ee2fa4a2dca0
+  UMCShare: e14e1399673fa361cddbde3a05b3743e10f673f7
+  UMDevice: da050ba77e5075b1ec08303065722d25f599e483
+  YYKit: 7cda43304a8dc3696c449041e2cb3107b4e236e7
+
+PODFILE CHECKSUM: f3f22866234a8193b9b4e425de3669418f8a9c99
+
+COCOAPODS: 1.10.1

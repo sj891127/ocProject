@@ -1,0 +1,968 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 51;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E5156130264A2547007C6907 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = E515612F264A2547007C6907 /* AppDelegate.m */; };
+		E5156136264A2547007C6907 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = E5156135264A2547007C6907 /* ViewController.m */; };
+		E5156139264A2547007C6907 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E5156137264A2547007C6907 /* Main.storyboard */; };
+		E515613B264A2549007C6907 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E515613A264A2549007C6907 /* Assets.xcassets */; };
+		E515613E264A2549007C6907 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E515613C264A2549007C6907 /* LaunchScreen.storyboard */; };
+		E5156141264A2549007C6907 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = E5156140264A2549007C6907 /* main.m */; };
+		E55F2F9C26BE511C003BC4A6 /* TestViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = E55F2F9B26BE511C003BC4A6 /* TestViewController.m */; };
+		E55F2FA026BE53CD003BC4A6 /* TestModel.m in Sources */ = {isa = PBXBuildFile; fileRef = E55F2F9F26BE53CD003BC4A6 /* TestModel.m */; };
+		E5B3D6FC265CD5D0001ED365 /* MKWebViewUserContentHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D6F8265CD5D0001ED365 /* MKWebViewUserContentHandler.m */; };
+		E5B3D6FD265CD5D0001ED365 /* MKWeakWebViewScriptMessageDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D6F9265CD5D0001ED365 /* MKWeakWebViewScriptMessageDelegate.m */; };
+		E5B3D6FE265CD5D0001ED365 /* MKWebViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D6FB265CD5D0001ED365 /* MKWebViewController.m */; };
+		E5B3D70A265CDB39001ED365 /* MKPayHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D706265CDB39001ED365 /* MKPayHelper.m */; };
+		E5B3D70B265CDB39001ED365 /* MKIAPDelegateImpl.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D709265CDB39001ED365 /* MKIAPDelegateImpl.m */; };
+		E5B3D70D265CDCEC001ED365 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E5B3D70C265CDCEC001ED365 /* StoreKit.framework */; };
+		E5B3D716265CDD49001ED365 /* MKVideoProgressView.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D70F265CDD49001ED365 /* MKVideoProgressView.m */; };
+		E5B3D717265CDD49001ED365 /* MKVideoViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D712265CDD49001ED365 /* MKVideoViewController.m */; };
+		E5B3D718265CDD49001ED365 /* MKVideoAVPlayer.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D713265CDD49001ED365 /* MKVideoAVPlayer.m */; };
+		E5B3D719265CDD49001ED365 /* MKVideoView.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D715265CDD49001ED365 /* MKVideoView.m */; };
+		E5B3D71E265CDE60001ED365 /* MKImagePickerManager.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D71A265CDE60001ED365 /* MKImagePickerManager.m */; };
+		E5B3D71F265CDE60001ED365 /* MKImagePickerImpl.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D71C265CDE60001ED365 /* MKImagePickerImpl.m */; };
+		E5B3D729265CDF70001ED365 /* MKPlatformRouterImp.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D720265CDF6F001ED365 /* MKPlatformRouterImp.m */; };
+		E5B3D72A265CDF70001ED365 /* MKFlutterViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D722265CDF70001ED365 /* MKFlutterViewController.m */; };
+		E5B3D72B265CDF70001ED365 /* MKFlutterMethodChannelHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D724265CDF70001ED365 /* MKFlutterMethodChannelHandler.m */; };
+		E5B3D72C265CDF70001ED365 /* MKFlutterEventChannelStreamHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D725265CDF70001ED365 /* MKFlutterEventChannelStreamHandler.m */; };
+		E5B3D72F265CE0C6001ED365 /* MKRouteController.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D72E265CE0C6001ED365 /* MKRouteController.m */; };
+		E5B3D73B265CE20C001ED365 /* MKShareModel.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D737265CE20C001ED365 /* MKShareModel.m */; };
+		E5B3D73C265CE20C001ED365 /* MKShareTool.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D73A265CE20C001ED365 /* MKShareTool.m */; };
+		E5B3D73F265CE2A9001ED365 /* Permission.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D73E265CE2A9001ED365 /* Permission.m */; };
+		E5B3D760265CF348001ED365 /* MKRequestManager.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D75F265CF348001ED365 /* MKRequestManager.m */; };
+		E5B3D764265CF35A001ED365 /* MKBasicHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D761265CF35A001ED365 /* MKBasicHandler.m */; };
+		E5B3D76E265CF36B001ED365 /* ResponseModel.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B3D769265CF36B001ED365 /* ResponseModel.m */; };
+		E5B42A8D265DF7A40084348D /* NSString+NTES.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B42A89265DF7A40084348D /* NSString+NTES.m */; };
+		E5B42A8E265DF7A40084348D /* NSString+AES.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B42A8A265DF7A40084348D /* NSString+AES.m */; };
+		E5B42A94265E3AF20084348D /* RunLoopViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = E5B42A93265E3AF20084348D /* RunLoopViewController.m */; };
+		E5EF1BFE264A548B00D7BE11 /* UIStructHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1BFC264A548B00D7BE11 /* UIStructHelper.m */; };
+		E5EF1C08264A565700D7BE11 /* Utils.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C07264A565700D7BE11 /* Utils.m */; };
+		E5EF1C0B264A57CF00D7BE11 /* BaseNavigationController.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C0A264A57CF00D7BE11 /* BaseNavigationController.m */; };
+		E5EF1C0E264A5A4900D7BE11 /* ValidObjc.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C0D264A5A4900D7BE11 /* ValidObjc.m */; };
+		E5EF1C14264A6D6C00D7BE11 /* NavigationView.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C13264A6D6C00D7BE11 /* NavigationView.m */; };
+		E5EF1C17264A6EBF00D7BE11 /* StatusView.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C16264A6EBF00D7BE11 /* StatusView.m */; };
+		E5EF1C1A264A6EF600D7BE11 /* BackButton.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C19264A6EF600D7BE11 /* BackButton.m */; };
+		E5EF1C1F264A734000D7BE11 /* SystemInfoUtil.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C1E264A734000D7BE11 /* SystemInfoUtil.m */; };
+		E5EF1C22264A74AD00D7BE11 /* OpenUDID.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C21264A74AD00D7BE11 /* OpenUDID.m */; };
+		E5EF1C25264A783400D7BE11 /* KeyChainStore.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C24264A783400D7BE11 /* KeyChainStore.m */; };
+		E5EF1C28264A7A0500D7BE11 /* NetWorkStatus.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C27264A7A0500D7BE11 /* NetWorkStatus.m */; };
+		E5EF1C2F264A7CD600D7BE11 /* Reachability.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C2E264A7CD600D7BE11 /* Reachability.m */; };
+		E5EF1C33264A81F400D7BE11 /* HUD.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C32264A81F400D7BE11 /* HUD.m */; };
+		E5EF1C37264A82C100D7BE11 /* UIColor+HEX.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C35264A82C100D7BE11 /* UIColor+HEX.m */; };
+		E5EF1C40264A9C6300D7BE11 /* NSObject+EasyKVO.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C3C264A9C6300D7BE11 /* NSObject+EasyKVO.m */; };
+		E5EF1C41264A9C6300D7BE11 /* NSTimer+timer.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C3F264A9C6300D7BE11 /* NSTimer+timer.m */; };
+		E5EF1C44264A9C6C00D7BE11 /* UIButton+button.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C43264A9C6C00D7BE11 /* UIButton+button.m */; };
+		E5EF1C56264A9C8500D7BE11 /* NSValue+valueSafe.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C4A264A9C8500D7BE11 /* NSValue+valueSafe.m */; };
+		E5EF1C57264A9C8500D7BE11 /* NSSet+setSafe.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C4B264A9C8500D7BE11 /* NSSet+setSafe.m */; };
+		E5EF1C58264A9C8500D7BE11 /* NSString+stringSafe.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C4C264A9C8500D7BE11 /* NSString+stringSafe.m */; };
+		E5EF1C59264A9C8500D7BE11 /* NSNull+nullSafe.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C4F264A9C8500D7BE11 /* NSNull+nullSafe.m */; };
+		E5EF1C5A264A9C8500D7BE11 /* NSDictionary+safeDictionary.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C50264A9C8500D7BE11 /* NSDictionary+safeDictionary.m */; };
+		E5EF1C5B264A9C8500D7BE11 /* NSArray+safeArray.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C52264A9C8500D7BE11 /* NSArray+safeArray.m */; };
+		E5EF1C5C264A9C8500D7BE11 /* NSNumber+numberSafe.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C54264A9C8500D7BE11 /* NSNumber+numberSafe.m */; };
+		E5EF1C5F264A9CDB00D7BE11 /* NSObject+Additions.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C5D264A9CDB00D7BE11 /* NSObject+Additions.m */; };
+		E5EF1C65264AA39200D7BE11 /* BaseViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = E5EF1C63264AA39200D7BE11 /* BaseViewController.m */; };
+		E90C3FBB6A3A3E97EE48BAD3 /* Pods_iOSProject.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1C29DAD6A3CF3AADB7F11D47 /* Pods_iOSProject.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1C29DAD6A3CF3AADB7F11D47 /* Pods_iOSProject.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_iOSProject.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		BBA3B6976E0FD94AC9656598 /* Pods-iOSProject.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iOSProject.release.xcconfig"; path = "Target Support Files/Pods-iOSProject/Pods-iOSProject.release.xcconfig"; sourceTree = "<group>"; };
+		D949FDC9E787FDA3FB948E61 /* Pods-iOSProject.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iOSProject.debug.xcconfig"; path = "Target Support Files/Pods-iOSProject/Pods-iOSProject.debug.xcconfig"; sourceTree = "<group>"; };
+		E515612B264A2547007C6907 /* iOSProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOSProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E515612E264A2547007C6907 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		E515612F264A2547007C6907 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		E5156134264A2547007C6907 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		E5156135264A2547007C6907 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		E5156138264A2547007C6907 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		E515613A264A2549007C6907 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E515613D264A2549007C6907 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		E515613F264A2549007C6907 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E5156140264A2549007C6907 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		E555E13B265D0C4800BACC5A /* MKNetworkConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MKNetworkConfig.h; sourceTree = "<group>"; };
+		E55F2F9A26BE511C003BC4A6 /* TestViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TestViewController.h; sourceTree = "<group>"; };
+		E55F2F9B26BE511C003BC4A6 /* TestViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TestViewController.m; sourceTree = "<group>"; };
+		E55F2F9E26BE53CD003BC4A6 /* TestModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TestModel.h; sourceTree = "<group>"; };
+		E55F2F9F26BE53CD003BC4A6 /* TestModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TestModel.m; sourceTree = "<group>"; };
+		E5B3D6F6265CD5D0001ED365 /* MKWebViewUserContentHandler.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKWebViewUserContentHandler.h; sourceTree = "<group>"; };
+		E5B3D6F7265CD5D0001ED365 /* MKWebViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKWebViewController.h; sourceTree = "<group>"; };
+		E5B3D6F8265CD5D0001ED365 /* MKWebViewUserContentHandler.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKWebViewUserContentHandler.m; sourceTree = "<group>"; };
+		E5B3D6F9265CD5D0001ED365 /* MKWeakWebViewScriptMessageDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKWeakWebViewScriptMessageDelegate.m; sourceTree = "<group>"; };
+		E5B3D6FA265CD5D0001ED365 /* MKWeakWebViewScriptMessageDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKWeakWebViewScriptMessageDelegate.h; sourceTree = "<group>"; };
+		E5B3D6FB265CD5D0001ED365 /* MKWebViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKWebViewController.m; sourceTree = "<group>"; };
+		E5B3D706265CDB39001ED365 /* MKPayHelper.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKPayHelper.m; sourceTree = "<group>"; };
+		E5B3D707265CDB39001ED365 /* MKPayHelper.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKPayHelper.h; sourceTree = "<group>"; };
+		E5B3D708265CDB39001ED365 /* MKIAPDelegateImpl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKIAPDelegateImpl.h; sourceTree = "<group>"; };
+		E5B3D709265CDB39001ED365 /* MKIAPDelegateImpl.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKIAPDelegateImpl.m; sourceTree = "<group>"; };
+		E5B3D70C265CDCEC001ED365 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		E5B3D70E265CDD49001ED365 /* MKVideoView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKVideoView.h; sourceTree = "<group>"; };
+		E5B3D70F265CDD49001ED365 /* MKVideoProgressView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKVideoProgressView.m; sourceTree = "<group>"; };
+		E5B3D710265CDD49001ED365 /* MKVideoProgressView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKVideoProgressView.h; sourceTree = "<group>"; };
+		E5B3D711265CDD49001ED365 /* MKVideoViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKVideoViewController.h; sourceTree = "<group>"; };
+		E5B3D712265CDD49001ED365 /* MKVideoViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKVideoViewController.m; sourceTree = "<group>"; };
+		E5B3D713265CDD49001ED365 /* MKVideoAVPlayer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKVideoAVPlayer.m; sourceTree = "<group>"; };
+		E5B3D714265CDD49001ED365 /* MKVideoAVPlayer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKVideoAVPlayer.h; sourceTree = "<group>"; };
+		E5B3D715265CDD49001ED365 /* MKVideoView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKVideoView.m; sourceTree = "<group>"; };
+		E5B3D71A265CDE60001ED365 /* MKImagePickerManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKImagePickerManager.m; sourceTree = "<group>"; };
+		E5B3D71B265CDE60001ED365 /* MKImagePickerImpl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKImagePickerImpl.h; sourceTree = "<group>"; };
+		E5B3D71C265CDE60001ED365 /* MKImagePickerImpl.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKImagePickerImpl.m; sourceTree = "<group>"; };
+		E5B3D71D265CDE60001ED365 /* MKImagePickerManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKImagePickerManager.h; sourceTree = "<group>"; };
+		E5B3D720265CDF6F001ED365 /* MKPlatformRouterImp.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKPlatformRouterImp.m; sourceTree = "<group>"; };
+		E5B3D721265CDF6F001ED365 /* MKPlatformRouterImp.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKPlatformRouterImp.h; sourceTree = "<group>"; };
+		E5B3D722265CDF70001ED365 /* MKFlutterViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKFlutterViewController.m; sourceTree = "<group>"; };
+		E5B3D723265CDF70001ED365 /* MKFlutterViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKFlutterViewController.h; sourceTree = "<group>"; };
+		E5B3D724265CDF70001ED365 /* MKFlutterMethodChannelHandler.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKFlutterMethodChannelHandler.m; sourceTree = "<group>"; };
+		E5B3D725265CDF70001ED365 /* MKFlutterEventChannelStreamHandler.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKFlutterEventChannelStreamHandler.m; sourceTree = "<group>"; };
+		E5B3D726265CDF70001ED365 /* MKFlutterMethodChannelHandler.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKFlutterMethodChannelHandler.h; sourceTree = "<group>"; };
+		E5B3D727265CDF70001ED365 /* MKFlutterEventChannelStreamHandler.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKFlutterEventChannelStreamHandler.h; sourceTree = "<group>"; };
+		E5B3D728265CDF70001ED365 /* MKFlutterConstants.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKFlutterConstants.h; sourceTree = "<group>"; };
+		E5B3D72D265CE0C6001ED365 /* MKRouteController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKRouteController.h; sourceTree = "<group>"; };
+		E5B3D72E265CE0C6001ED365 /* MKRouteController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKRouteController.m; sourceTree = "<group>"; };
+		E5B3D737265CE20C001ED365 /* MKShareModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKShareModel.m; sourceTree = "<group>"; };
+		E5B3D738265CE20C001ED365 /* MKShareTool.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKShareTool.h; sourceTree = "<group>"; };
+		E5B3D739265CE20C001ED365 /* MKShareModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKShareModel.h; sourceTree = "<group>"; };
+		E5B3D73A265CE20C001ED365 /* MKShareTool.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKShareTool.m; sourceTree = "<group>"; };
+		E5B3D73D265CE2A9001ED365 /* Permission.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Permission.h; sourceTree = "<group>"; };
+		E5B3D73E265CE2A9001ED365 /* Permission.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Permission.m; sourceTree = "<group>"; };
+		E5B3D75D265CF348001ED365 /* MKRequestManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKRequestManager.h; sourceTree = "<group>"; };
+		E5B3D75F265CF348001ED365 /* MKRequestManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKRequestManager.m; sourceTree = "<group>"; };
+		E5B3D761265CF35A001ED365 /* MKBasicHandler.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MKBasicHandler.m; sourceTree = "<group>"; };
+		E5B3D762265CF35A001ED365 /* MKBasicHandler.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MKBasicHandler.h; sourceTree = "<group>"; };
+		E5B3D769265CF36B001ED365 /* ResponseModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ResponseModel.m; sourceTree = "<group>"; };
+		E5B3D76B265CF36B001ED365 /* ResponseModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ResponseModel.h; sourceTree = "<group>"; };
+		E5B3D776265CFC2E001ED365 /* Enum.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Enum.h; sourceTree = "<group>"; };
+		E5B42A89265DF7A40084348D /* NSString+NTES.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSString+NTES.m"; sourceTree = "<group>"; };
+		E5B42A8A265DF7A40084348D /* NSString+AES.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSString+AES.m"; sourceTree = "<group>"; };
+		E5B42A8B265DF7A40084348D /* NSString+NTES.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSString+NTES.h"; sourceTree = "<group>"; };
+		E5B42A8C265DF7A40084348D /* NSString+AES.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSString+AES.h"; sourceTree = "<group>"; };
+		E5B42A92265E3AF20084348D /* RunLoopViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RunLoopViewController.h; sourceTree = "<group>"; };
+		E5B42A93265E3AF20084348D /* RunLoopViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RunLoopViewController.m; sourceTree = "<group>"; };
+		E5EF1BFC264A548B00D7BE11 /* UIStructHelper.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = UIStructHelper.m; sourceTree = "<group>"; };
+		E5EF1BFD264A548B00D7BE11 /* UIStructHelper.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = UIStructHelper.h; sourceTree = "<group>"; };
+		E5EF1C02264A552000D7BE11 /* SingletonSynthesizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SingletonSynthesizer.h; sourceTree = "<group>"; };
+		E5EF1C06264A565700D7BE11 /* Utils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Utils.h; sourceTree = "<group>"; };
+		E5EF1C07264A565700D7BE11 /* Utils.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Utils.m; sourceTree = "<group>"; };
+		E5EF1C09264A57CF00D7BE11 /* BaseNavigationController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BaseNavigationController.h; sourceTree = "<group>"; };
+		E5EF1C0A264A57CF00D7BE11 /* BaseNavigationController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BaseNavigationController.m; sourceTree = "<group>"; };
+		E5EF1C0C264A5A4900D7BE11 /* ValidObjc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ValidObjc.h; sourceTree = "<group>"; };
+		E5EF1C0D264A5A4900D7BE11 /* ValidObjc.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ValidObjc.m; sourceTree = "<group>"; };
+		E5EF1C0F264A5D3700D7BE11 /* TabViewControllerProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TabViewControllerProtocol.h; sourceTree = "<group>"; };
+		E5EF1C10264A60B700D7BE11 /* LogConst.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LogConst.h; sourceTree = "<group>"; };
+		E5EF1C12264A6D6C00D7BE11 /* NavigationView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NavigationView.h; sourceTree = "<group>"; };
+		E5EF1C13264A6D6C00D7BE11 /* NavigationView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NavigationView.m; sourceTree = "<group>"; };
+		E5EF1C15264A6EBF00D7BE11 /* StatusView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = StatusView.h; sourceTree = "<group>"; };
+		E5EF1C16264A6EBF00D7BE11 /* StatusView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = StatusView.m; sourceTree = "<group>"; };
+		E5EF1C18264A6EF600D7BE11 /* BackButton.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BackButton.h; sourceTree = "<group>"; };
+		E5EF1C19264A6EF600D7BE11 /* BackButton.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BackButton.m; sourceTree = "<group>"; };
+		E5EF1C1D264A734000D7BE11 /* SystemInfoUtil.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SystemInfoUtil.h; sourceTree = "<group>"; };
+		E5EF1C1E264A734000D7BE11 /* SystemInfoUtil.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SystemInfoUtil.m; sourceTree = "<group>"; };
+		E5EF1C20264A74AD00D7BE11 /* OpenUDID.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OpenUDID.h; sourceTree = "<group>"; };
+		E5EF1C21264A74AD00D7BE11 /* OpenUDID.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OpenUDID.m; sourceTree = "<group>"; };
+		E5EF1C23264A783400D7BE11 /* KeyChainStore.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = KeyChainStore.h; sourceTree = "<group>"; };
+		E5EF1C24264A783400D7BE11 /* KeyChainStore.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = KeyChainStore.m; sourceTree = "<group>"; };
+		E5EF1C26264A7A0500D7BE11 /* NetWorkStatus.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NetWorkStatus.h; sourceTree = "<group>"; };
+		E5EF1C27264A7A0500D7BE11 /* NetWorkStatus.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NetWorkStatus.m; sourceTree = "<group>"; };
+		E5EF1C2D264A7CD600D7BE11 /* Reachability.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Reachability.h; sourceTree = "<group>"; };
+		E5EF1C2E264A7CD600D7BE11 /* Reachability.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Reachability.m; sourceTree = "<group>"; };
+		E5EF1C31264A81E700D7BE11 /* HUD.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = HUD.h; sourceTree = "<group>"; };
+		E5EF1C32264A81F400D7BE11 /* HUD.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = HUD.m; sourceTree = "<group>"; };
+		E5EF1C35264A82C100D7BE11 /* UIColor+HEX.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIColor+HEX.m"; sourceTree = "<group>"; };
+		E5EF1C36264A82C100D7BE11 /* UIColor+HEX.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIColor+HEX.h"; sourceTree = "<group>"; };
+		E5EF1C38264A859A00D7BE11 /* PrefixHeader.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PrefixHeader.pch; sourceTree = "<group>"; };
+		E5EF1C3A264A93A700D7BE11 /* CommomMacros.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CommomMacros.h; sourceTree = "<group>"; };
+		E5EF1C3C264A9C6300D7BE11 /* NSObject+EasyKVO.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSObject+EasyKVO.m"; sourceTree = "<group>"; };
+		E5EF1C3D264A9C6300D7BE11 /* NSObject+EasyKVO.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSObject+EasyKVO.h"; sourceTree = "<group>"; };
+		E5EF1C3E264A9C6300D7BE11 /* NSTimer+timer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSTimer+timer.h"; sourceTree = "<group>"; };
+		E5EF1C3F264A9C6300D7BE11 /* NSTimer+timer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSTimer+timer.m"; sourceTree = "<group>"; };
+		E5EF1C42264A9C6C00D7BE11 /* UIButton+button.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIButton+button.h"; sourceTree = "<group>"; };
+		E5EF1C43264A9C6C00D7BE11 /* UIButton+button.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIButton+button.m"; sourceTree = "<group>"; };
+		E5EF1C48264A9C8500D7BE11 /* NSString+stringSafe.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSString+stringSafe.h"; sourceTree = "<group>"; };
+		E5EF1C49264A9C8500D7BE11 /* NSSet+setSafe.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSSet+setSafe.h"; sourceTree = "<group>"; };
+		E5EF1C4A264A9C8500D7BE11 /* NSValue+valueSafe.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSValue+valueSafe.m"; sourceTree = "<group>"; };
+		E5EF1C4B264A9C8500D7BE11 /* NSSet+setSafe.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSSet+setSafe.m"; sourceTree = "<group>"; };
+		E5EF1C4C264A9C8500D7BE11 /* NSString+stringSafe.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSString+stringSafe.m"; sourceTree = "<group>"; };
+		E5EF1C4D264A9C8500D7BE11 /* NSValue+valueSafe.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSValue+valueSafe.h"; sourceTree = "<group>"; };
+		E5EF1C4E264A9C8500D7BE11 /* NSNull+nullSafe.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSNull+nullSafe.h"; sourceTree = "<group>"; };
+		E5EF1C4F264A9C8500D7BE11 /* NSNull+nullSafe.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSNull+nullSafe.m"; sourceTree = "<group>"; };
+		E5EF1C50264A9C8500D7BE11 /* NSDictionary+safeDictionary.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSDictionary+safeDictionary.m"; sourceTree = "<group>"; };
+		E5EF1C51264A9C8500D7BE11 /* NSArray+safeArray.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSArray+safeArray.h"; sourceTree = "<group>"; };
+		E5EF1C52264A9C8500D7BE11 /* NSArray+safeArray.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSArray+safeArray.m"; sourceTree = "<group>"; };
+		E5EF1C53264A9C8500D7BE11 /* NSDictionary+safeDictionary.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSDictionary+safeDictionary.h"; sourceTree = "<group>"; };
+		E5EF1C54264A9C8500D7BE11 /* NSNumber+numberSafe.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSNumber+numberSafe.m"; sourceTree = "<group>"; };
+		E5EF1C55264A9C8500D7BE11 /* NSNumber+numberSafe.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSNumber+numberSafe.h"; sourceTree = "<group>"; };
+		E5EF1C5D264A9CDB00D7BE11 /* NSObject+Additions.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSObject+Additions.m"; sourceTree = "<group>"; };
+		E5EF1C5E264A9CDB00D7BE11 /* NSObject+Additions.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSObject+Additions.h"; sourceTree = "<group>"; };
+		E5EF1C63264AA39200D7BE11 /* BaseViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = BaseViewController.m; sourceTree = "<group>"; };
+		E5EF1C64264AA39200D7BE11 /* BaseViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BaseViewController.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E5156128264A2547007C6907 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5B3D70D265CDCEC001ED365 /* StoreKit.framework in Frameworks */,
+				E90C3FBB6A3A3E97EE48BAD3 /* Pods_iOSProject.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B4847C8F65E68A82C1345D2F /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				D949FDC9E787FDA3FB948E61 /* Pods-iOSProject.debug.xcconfig */,
+				BBA3B6976E0FD94AC9656598 /* Pods-iOSProject.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		D78219B74EB63BE4262849E5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E5B3D70C265CDCEC001ED365 /* StoreKit.framework */,
+				1C29DAD6A3CF3AADB7F11D47 /* Pods_iOSProject.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E5156122264A2547007C6907 = {
+			isa = PBXGroup;
+			children = (
+				E515612D264A2547007C6907 /* iOSProject */,
+				E515612C264A2547007C6907 /* Products */,
+				B4847C8F65E68A82C1345D2F /* Pods */,
+				D78219B74EB63BE4262849E5 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		E515612C264A2547007C6907 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E515612B264A2547007C6907 /* iOSProject.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E515612D264A2547007C6907 /* iOSProject */ = {
+			isa = PBXGroup;
+			children = (
+				E55F2FA126BE54DB003BC4A6 /* RunLoop */,
+				E555E13A265D0BF200BACC5A /* Test */,
+				E5B3D742265CF304001ED365 /* NetWork */,
+				E551AA52265B4D490051FF72 /* Component */,
+				E5B11EBE264D733600B6DBD6 /* Flutter */,
+				E5EF1C62264AA33B00D7BE11 /* Route */,
+				E5EF1C39264A937E00D7BE11 /* Macros */,
+				E5EF1C34264A82B100D7BE11 /* Category */,
+				E5EF1C30264A81DC00D7BE11 /* Hud */,
+				E5EF1C29264A7CC000D7BE11 /* Reachability */,
+				E5EF1C1C264A731000D7BE11 /* Utils */,
+				E5EF1C1B264A6FBC00D7BE11 /* TabBar */,
+				E5EF1C11264A6D5D00D7BE11 /* Base */,
+				E5EF1C10264A60B700D7BE11 /* LogConst.h */,
+				E5EF1C02264A552000D7BE11 /* SingletonSynthesizer.h */,
+				E515612E264A2547007C6907 /* AppDelegate.h */,
+				E515612F264A2547007C6907 /* AppDelegate.m */,
+				E5156134264A2547007C6907 /* ViewController.h */,
+				E5156135264A2547007C6907 /* ViewController.m */,
+				E5156137264A2547007C6907 /* Main.storyboard */,
+				E515613A264A2549007C6907 /* Assets.xcassets */,
+				E515613C264A2549007C6907 /* LaunchScreen.storyboard */,
+				E515613F264A2549007C6907 /* Info.plist */,
+				E5156140264A2549007C6907 /* main.m */,
+				E5EF1C38264A859A00D7BE11 /* PrefixHeader.pch */,
+			);
+			path = iOSProject;
+			sourceTree = "<group>";
+		};
+		E551AA52265B4D490051FF72 /* Component */ = {
+			isa = PBXGroup;
+			children = (
+				E5B3D730265CE1FB001ED365 /* ShareTool */,
+				E5B3D6FF265CDB29001ED365 /* Pay */,
+				E5B3D6F5265CD59B001ED365 /* WebView */,
+				E551AA58265B4D9B0051FF72 /* Camera */,
+				E551AA53265B4D9B0051FF72 /* Photo */,
+			);
+			path = Component;
+			sourceTree = "<group>";
+		};
+		E551AA53265B4D9B0051FF72 /* Photo */ = {
+			isa = PBXGroup;
+			children = (
+				E5B3D71B265CDE60001ED365 /* MKImagePickerImpl.h */,
+				E5B3D71C265CDE60001ED365 /* MKImagePickerImpl.m */,
+				E5B3D71D265CDE60001ED365 /* MKImagePickerManager.h */,
+				E5B3D71A265CDE60001ED365 /* MKImagePickerManager.m */,
+			);
+			path = Photo;
+			sourceTree = "<group>";
+		};
+		E551AA58265B4D9B0051FF72 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				E5B3D714265CDD49001ED365 /* MKVideoAVPlayer.h */,
+				E5B3D713265CDD49001ED365 /* MKVideoAVPlayer.m */,
+				E5B3D710265CDD49001ED365 /* MKVideoProgressView.h */,
+				E5B3D70F265CDD49001ED365 /* MKVideoProgressView.m */,
+				E5B3D70E265CDD49001ED365 /* MKVideoView.h */,
+				E5B3D715265CDD49001ED365 /* MKVideoView.m */,
+				E5B3D711265CDD49001ED365 /* MKVideoViewController.h */,
+				E5B3D712265CDD49001ED365 /* MKVideoViewController.m */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		E555E13A265D0BF200BACC5A /* Test */ = {
+			isa = PBXGroup;
+			children = (
+				E55F2F9D26BE514C003BC4A6 /* model */,
+				E55F2F9626BE5100003BC4A6 /* VC */,
+			);
+			path = Test;
+			sourceTree = "<group>";
+		};
+		E55F2F9626BE5100003BC4A6 /* VC */ = {
+			isa = PBXGroup;
+			children = (
+				E55F2F9A26BE511C003BC4A6 /* TestViewController.h */,
+				E55F2F9B26BE511C003BC4A6 /* TestViewController.m */,
+			);
+			path = VC;
+			sourceTree = "<group>";
+		};
+		E55F2F9D26BE514C003BC4A6 /* model */ = {
+			isa = PBXGroup;
+			children = (
+				E55F2F9E26BE53CD003BC4A6 /* TestModel.h */,
+				E55F2F9F26BE53CD003BC4A6 /* TestModel.m */,
+			);
+			path = model;
+			sourceTree = "<group>";
+		};
+		E55F2FA126BE54DB003BC4A6 /* RunLoop */ = {
+			isa = PBXGroup;
+			children = (
+				E5B42A92265E3AF20084348D /* RunLoopViewController.h */,
+				E5B42A93265E3AF20084348D /* RunLoopViewController.m */,
+			);
+			path = RunLoop;
+			sourceTree = "<group>";
+		};
+		E5B11EBE264D733600B6DBD6 /* Flutter */ = {
+			isa = PBXGroup;
+			children = (
+				E5B3D728265CDF70001ED365 /* MKFlutterConstants.h */,
+				E5B3D727265CDF70001ED365 /* MKFlutterEventChannelStreamHandler.h */,
+				E5B3D725265CDF70001ED365 /* MKFlutterEventChannelStreamHandler.m */,
+				E5B3D726265CDF70001ED365 /* MKFlutterMethodChannelHandler.h */,
+				E5B3D724265CDF70001ED365 /* MKFlutterMethodChannelHandler.m */,
+				E5B3D723265CDF70001ED365 /* MKFlutterViewController.h */,
+				E5B3D722265CDF70001ED365 /* MKFlutterViewController.m */,
+				E5B3D721265CDF6F001ED365 /* MKPlatformRouterImp.h */,
+				E5B3D720265CDF6F001ED365 /* MKPlatformRouterImp.m */,
+			);
+			path = Flutter;
+			sourceTree = "<group>";
+		};
+		E5B3D6F5265CD59B001ED365 /* WebView */ = {
+			isa = PBXGroup;
+			children = (
+				E5B3D6FA265CD5D0001ED365 /* MKWeakWebViewScriptMessageDelegate.h */,
+				E5B3D6F9265CD5D0001ED365 /* MKWeakWebViewScriptMessageDelegate.m */,
+				E5B3D6F7265CD5D0001ED365 /* MKWebViewController.h */,
+				E5B3D6FB265CD5D0001ED365 /* MKWebViewController.m */,
+				E5B3D6F6265CD5D0001ED365 /* MKWebViewUserContentHandler.h */,
+				E5B3D6F8265CD5D0001ED365 /* MKWebViewUserContentHandler.m */,
+			);
+			path = WebView;
+			sourceTree = "<group>";
+		};
+		E5B3D6FF265CDB29001ED365 /* Pay */ = {
+			isa = PBXGroup;
+			children = (
+				E5B3D708265CDB39001ED365 /* MKIAPDelegateImpl.h */,
+				E5B3D709265CDB39001ED365 /* MKIAPDelegateImpl.m */,
+				E5B3D707265CDB39001ED365 /* MKPayHelper.h */,
+				E5B3D706265CDB39001ED365 /* MKPayHelper.m */,
+			);
+			path = Pay;
+			sourceTree = "<group>";
+		};
+		E5B3D730265CE1FB001ED365 /* ShareTool */ = {
+			isa = PBXGroup;
+			children = (
+				E5B3D739265CE20C001ED365 /* MKShareModel.h */,
+				E5B3D737265CE20C001ED365 /* MKShareModel.m */,
+				E5B3D738265CE20C001ED365 /* MKShareTool.h */,
+				E5B3D73A265CE20C001ED365 /* MKShareTool.m */,
+			);
+			path = ShareTool;
+			sourceTree = "<group>";
+		};
+		E5B3D742265CF304001ED365 /* NetWork */ = {
+			isa = PBXGroup;
+			children = (
+				E5B3D743265CF304001ED365 /* Network */,
+				E5B3D747265CF304001ED365 /* Business */,
+				E5B3D74B265CF304001ED365 /* Model */,
+			);
+			path = NetWork;
+			sourceTree = "<group>";
+		};
+		E5B3D743265CF304001ED365 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				E5B3D75D265CF348001ED365 /* MKRequestManager.h */,
+				E5B3D75F265CF348001ED365 /* MKRequestManager.m */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		E5B3D747265CF304001ED365 /* Business */ = {
+			isa = PBXGroup;
+			children = (
+				E555E13B265D0C4800BACC5A /* MKNetworkConfig.h */,
+				E5B3D762265CF35A001ED365 /* MKBasicHandler.h */,
+				E5B3D761265CF35A001ED365 /* MKBasicHandler.m */,
+			);
+			path = Business;
+			sourceTree = "<group>";
+		};
+		E5B3D74B265CF304001ED365 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				E5B3D76B265CF36B001ED365 /* ResponseModel.h */,
+				E5B3D769265CF36B001ED365 /* ResponseModel.m */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		E5EF1C11264A6D5D00D7BE11 /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				E5EF1C64264AA39200D7BE11 /* BaseViewController.h */,
+				E5EF1C63264AA39200D7BE11 /* BaseViewController.m */,
+				E5EF1C09264A57CF00D7BE11 /* BaseNavigationController.h */,
+				E5EF1C0A264A57CF00D7BE11 /* BaseNavigationController.m */,
+				E5EF1C12264A6D6C00D7BE11 /* NavigationView.h */,
+				E5EF1C13264A6D6C00D7BE11 /* NavigationView.m */,
+				E5EF1C15264A6EBF00D7BE11 /* StatusView.h */,
+				E5EF1C16264A6EBF00D7BE11 /* StatusView.m */,
+				E5EF1C18264A6EF600D7BE11 /* BackButton.h */,
+				E5EF1C19264A6EF600D7BE11 /* BackButton.m */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
+		E5EF1C1B264A6FBC00D7BE11 /* TabBar */ = {
+			isa = PBXGroup;
+			children = (
+				E5EF1C0F264A5D3700D7BE11 /* TabViewControllerProtocol.h */,
+				E5EF1BFD264A548B00D7BE11 /* UIStructHelper.h */,
+				E5EF1BFC264A548B00D7BE11 /* UIStructHelper.m */,
+			);
+			path = TabBar;
+			sourceTree = "<group>";
+		};
+		E5EF1C1C264A731000D7BE11 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				E5B3D73D265CE2A9001ED365 /* Permission.h */,
+				E5B3D73E265CE2A9001ED365 /* Permission.m */,
+				E5EF1C23264A783400D7BE11 /* KeyChainStore.h */,
+				E5EF1C24264A783400D7BE11 /* KeyChainStore.m */,
+				E5EF1C06264A565700D7BE11 /* Utils.h */,
+				E5EF1C07264A565700D7BE11 /* Utils.m */,
+				E5EF1C0C264A5A4900D7BE11 /* ValidObjc.h */,
+				E5EF1C0D264A5A4900D7BE11 /* ValidObjc.m */,
+				E5EF1C1D264A734000D7BE11 /* SystemInfoUtil.h */,
+				E5EF1C1E264A734000D7BE11 /* SystemInfoUtil.m */,
+				E5EF1C20264A74AD00D7BE11 /* OpenUDID.h */,
+				E5EF1C21264A74AD00D7BE11 /* OpenUDID.m */,
+				E5EF1C26264A7A0500D7BE11 /* NetWorkStatus.h */,
+				E5EF1C27264A7A0500D7BE11 /* NetWorkStatus.m */,
+				E5B3D776265CFC2E001ED365 /* Enum.h */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		E5EF1C29264A7CC000D7BE11 /* Reachability */ = {
+			isa = PBXGroup;
+			children = (
+				E5EF1C2D264A7CD600D7BE11 /* Reachability.h */,
+				E5EF1C2E264A7CD600D7BE11 /* Reachability.m */,
+			);
+			path = Reachability;
+			sourceTree = "<group>";
+		};
+		E5EF1C30264A81DC00D7BE11 /* Hud */ = {
+			isa = PBXGroup;
+			children = (
+				E5EF1C31264A81E700D7BE11 /* HUD.h */,
+				E5EF1C32264A81F400D7BE11 /* HUD.m */,
+			);
+			path = Hud;
+			sourceTree = "<group>";
+		};
+		E5EF1C34264A82B100D7BE11 /* Category */ = {
+			isa = PBXGroup;
+			children = (
+				E5B42A8C265DF7A40084348D /* NSString+AES.h */,
+				E5B42A8A265DF7A40084348D /* NSString+AES.m */,
+				E5B42A8B265DF7A40084348D /* NSString+NTES.h */,
+				E5B42A89265DF7A40084348D /* NSString+NTES.m */,
+				E5EF1C3B264A9BDD00D7BE11 /* Safe */,
+				E5EF1C42264A9C6C00D7BE11 /* UIButton+button.h */,
+				E5EF1C43264A9C6C00D7BE11 /* UIButton+button.m */,
+				E5EF1C3D264A9C6300D7BE11 /* NSObject+EasyKVO.h */,
+				E5EF1C3C264A9C6300D7BE11 /* NSObject+EasyKVO.m */,
+				E5EF1C3E264A9C6300D7BE11 /* NSTimer+timer.h */,
+				E5EF1C3F264A9C6300D7BE11 /* NSTimer+timer.m */,
+				E5EF1C36264A82C100D7BE11 /* UIColor+HEX.h */,
+				E5EF1C35264A82C100D7BE11 /* UIColor+HEX.m */,
+			);
+			path = Category;
+			sourceTree = "<group>";
+		};
+		E5EF1C39264A937E00D7BE11 /* Macros */ = {
+			isa = PBXGroup;
+			children = (
+				E5EF1C3A264A93A700D7BE11 /* CommomMacros.h */,
+			);
+			path = Macros;
+			sourceTree = "<group>";
+		};
+		E5EF1C3B264A9BDD00D7BE11 /* Safe */ = {
+			isa = PBXGroup;
+			children = (
+				E5EF1C5E264A9CDB00D7BE11 /* NSObject+Additions.h */,
+				E5EF1C5D264A9CDB00D7BE11 /* NSObject+Additions.m */,
+				E5EF1C51264A9C8500D7BE11 /* NSArray+safeArray.h */,
+				E5EF1C52264A9C8500D7BE11 /* NSArray+safeArray.m */,
+				E5EF1C53264A9C8500D7BE11 /* NSDictionary+safeDictionary.h */,
+				E5EF1C50264A9C8500D7BE11 /* NSDictionary+safeDictionary.m */,
+				E5EF1C4E264A9C8500D7BE11 /* NSNull+nullSafe.h */,
+				E5EF1C4F264A9C8500D7BE11 /* NSNull+nullSafe.m */,
+				E5EF1C55264A9C8500D7BE11 /* NSNumber+numberSafe.h */,
+				E5EF1C54264A9C8500D7BE11 /* NSNumber+numberSafe.m */,
+				E5EF1C49264A9C8500D7BE11 /* NSSet+setSafe.h */,
+				E5EF1C4B264A9C8500D7BE11 /* NSSet+setSafe.m */,
+				E5EF1C48264A9C8500D7BE11 /* NSString+stringSafe.h */,
+				E5EF1C4C264A9C8500D7BE11 /* NSString+stringSafe.m */,
+				E5EF1C4D264A9C8500D7BE11 /* NSValue+valueSafe.h */,
+				E5EF1C4A264A9C8500D7BE11 /* NSValue+valueSafe.m */,
+			);
+			path = Safe;
+			sourceTree = "<group>";
+		};
+		E5EF1C62264AA33B00D7BE11 /* Route */ = {
+			isa = PBXGroup;
+			children = (
+				E5B3D72D265CE0C6001ED365 /* MKRouteController.h */,
+				E5B3D72E265CE0C6001ED365 /* MKRouteController.m */,
+			);
+			path = Route;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E515612A264A2547007C6907 /* iOSProject */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E5156144264A2549007C6907 /* Build configuration list for PBXNativeTarget "iOSProject" */;
+			buildPhases = (
+				422CBF08EC633FFFF72E46EE /* [CP] Check Pods Manifest.lock */,
+				499BE9BB545C456613F446AB /* [CP-User] Run Flutter Build flutter_app Script */,
+				E5156127264A2547007C6907 /* Sources */,
+				E5156128264A2547007C6907 /* Frameworks */,
+				E5156129264A2547007C6907 /* Resources */,
+				74D1550C16A7A37508E787B3 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iOSProject;
+			productName = iOSProject;
+			productReference = E515612B264A2547007C6907 /* iOSProject.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E5156123264A2547007C6907 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1250;
+				TargetAttributes = {
+					E515612A264A2547007C6907 = {
+						CreatedOnToolsVersion = 12.5;
+					};
+				};
+			};
+			buildConfigurationList = E5156126264A2547007C6907 /* Build configuration list for PBXProject "iOSProject" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E5156122264A2547007C6907;
+			productRefGroup = E515612C264A2547007C6907 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E515612A264A2547007C6907 /* iOSProject */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E5156129264A2547007C6907 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E515613E264A2549007C6907 /* LaunchScreen.storyboard in Resources */,
+				E515613B264A2549007C6907 /* Assets.xcassets in Resources */,
+				E5156139264A2547007C6907 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		422CBF08EC633FFFF72E46EE /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-iOSProject-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		499BE9BB545C456613F446AB /* [CP-User] Run Flutter Build flutter_app Script */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${SRCROOT}/../flutter_app/.metadata",
+				"${SRCROOT}/../flutter_app/.ios/Flutter/App.framework/App",
+				"${SRCROOT}/../flutter_app/.ios/Flutter/engine/Flutter.framework/Flutter",
+				"${SRCROOT}/../flutter_app/.ios/Flutter/flutter_export_environment.sh",
+			);
+			name = "[CP-User] Run Flutter Build flutter_app Script";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nset -u\nsource \"${SRCROOT}/../flutter_app/.ios/Flutter/flutter_export_environment.sh\"\n\"$FLUTTER_ROOT\"/packages/flutter_tools/bin/xcode_backend.sh build";
+		};
+		74D1550C16A7A37508E787B3 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-iOSProject/Pods-iOSProject-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-iOSProject/Pods-iOSProject-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-iOSProject/Pods-iOSProject-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E5156127264A2547007C6907 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5B42A94265E3AF20084348D /* RunLoopViewController.m in Sources */,
+				E5B3D719265CDD49001ED365 /* MKVideoView.m in Sources */,
+				E5156136264A2547007C6907 /* ViewController.m in Sources */,
+				E5156130264A2547007C6907 /* AppDelegate.m in Sources */,
+				E5B3D718265CDD49001ED365 /* MKVideoAVPlayer.m in Sources */,
+				E5EF1C5F264A9CDB00D7BE11 /* NSObject+Additions.m in Sources */,
+				E5B3D73F265CE2A9001ED365 /* Permission.m in Sources */,
+				E5B3D716265CDD49001ED365 /* MKVideoProgressView.m in Sources */,
+				E5B3D717265CDD49001ED365 /* MKVideoViewController.m in Sources */,
+				E5EF1BFE264A548B00D7BE11 /* UIStructHelper.m in Sources */,
+				E5B3D6FE265CD5D0001ED365 /* MKWebViewController.m in Sources */,
+				E5EF1C22264A74AD00D7BE11 /* OpenUDID.m in Sources */,
+				E5B3D71E265CDE60001ED365 /* MKImagePickerManager.m in Sources */,
+				E5B3D72F265CE0C6001ED365 /* MKRouteController.m in Sources */,
+				E5EF1C25264A783400D7BE11 /* KeyChainStore.m in Sources */,
+				E5EF1C1F264A734000D7BE11 /* SystemInfoUtil.m in Sources */,
+				E5B3D72B265CDF70001ED365 /* MKFlutterMethodChannelHandler.m in Sources */,
+				E5156141264A2549007C6907 /* main.m in Sources */,
+				E5B3D76E265CF36B001ED365 /* ResponseModel.m in Sources */,
+				E5EF1C5C264A9C8500D7BE11 /* NSNumber+numberSafe.m in Sources */,
+				E5EF1C5A264A9C8500D7BE11 /* NSDictionary+safeDictionary.m in Sources */,
+				E5EF1C59264A9C8500D7BE11 /* NSNull+nullSafe.m in Sources */,
+				E5EF1C5B264A9C8500D7BE11 /* NSArray+safeArray.m in Sources */,
+				E5EF1C17264A6EBF00D7BE11 /* StatusView.m in Sources */,
+				E5B3D70B265CDB39001ED365 /* MKIAPDelegateImpl.m in Sources */,
+				E5B3D6FC265CD5D0001ED365 /* MKWebViewUserContentHandler.m in Sources */,
+				E5EF1C28264A7A0500D7BE11 /* NetWorkStatus.m in Sources */,
+				E5B42A8E265DF7A40084348D /* NSString+AES.m in Sources */,
+				E5B3D6FD265CD5D0001ED365 /* MKWeakWebViewScriptMessageDelegate.m in Sources */,
+				E55F2F9C26BE511C003BC4A6 /* TestViewController.m in Sources */,
+				E5B3D71F265CDE60001ED365 /* MKImagePickerImpl.m in Sources */,
+				E5B3D70A265CDB39001ED365 /* MKPayHelper.m in Sources */,
+				E5EF1C0E264A5A4900D7BE11 /* ValidObjc.m in Sources */,
+				E5EF1C37264A82C100D7BE11 /* UIColor+HEX.m in Sources */,
+				E5B3D72C265CDF70001ED365 /* MKFlutterEventChannelStreamHandler.m in Sources */,
+				E5EF1C0B264A57CF00D7BE11 /* BaseNavigationController.m in Sources */,
+				E5EF1C65264AA39200D7BE11 /* BaseViewController.m in Sources */,
+				E5B3D73C265CE20C001ED365 /* MKShareTool.m in Sources */,
+				E5B3D729265CDF70001ED365 /* MKPlatformRouterImp.m in Sources */,
+				E5EF1C1A264A6EF600D7BE11 /* BackButton.m in Sources */,
+				E5B3D760265CF348001ED365 /* MKRequestManager.m in Sources */,
+				E5EF1C57264A9C8500D7BE11 /* NSSet+setSafe.m in Sources */,
+				E5EF1C40264A9C6300D7BE11 /* NSObject+EasyKVO.m in Sources */,
+				E5EF1C08264A565700D7BE11 /* Utils.m in Sources */,
+				E5EF1C14264A6D6C00D7BE11 /* NavigationView.m in Sources */,
+				E5EF1C33264A81F400D7BE11 /* HUD.m in Sources */,
+				E5B3D72A265CDF70001ED365 /* MKFlutterViewController.m in Sources */,
+				E55F2FA026BE53CD003BC4A6 /* TestModel.m in Sources */,
+				E5B3D764265CF35A001ED365 /* MKBasicHandler.m in Sources */,
+				E5EF1C56264A9C8500D7BE11 /* NSValue+valueSafe.m in Sources */,
+				E5B3D73B265CE20C001ED365 /* MKShareModel.m in Sources */,
+				E5B42A8D265DF7A40084348D /* NSString+NTES.m in Sources */,
+				E5EF1C2F264A7CD600D7BE11 /* Reachability.m in Sources */,
+				E5EF1C41264A9C6300D7BE11 /* NSTimer+timer.m in Sources */,
+				E5EF1C58264A9C8500D7BE11 /* NSString+stringSafe.m in Sources */,
+				E5EF1C44264A9C6C00D7BE11 /* UIButton+button.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		E5156137264A2547007C6907 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E5156138264A2547007C6907 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		E515613C264A2549007C6907 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E515613D264A2549007C6907 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		E5156142264A2549007C6907 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		E5156143264A2549007C6907 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E5156145264A2549007C6907 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D949FDC9E787FDA3FB948E61 /* Pods-iOSProject.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = P2ZL3LJVPZ;
+				ENABLE_BITCODE = NO;
+				GCC_PREFIX_HEADER = "$(SRCROOT)/iOSProject/PrefixHeader.pch";
+				INFOPLIST_FILE = iOSProject/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sj.iOSProject;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E5156146264A2549007C6907 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BBA3B6976E0FD94AC9656598 /* Pods-iOSProject.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = P2ZL3LJVPZ;
+				ENABLE_BITCODE = NO;
+				GCC_PREFIX_HEADER = "$(SRCROOT)/iOSProject/PrefixHeader.pch";
+				INFOPLIST_FILE = iOSProject/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sj.iOSProject;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E5156126264A2547007C6907 /* Build configuration list for PBXProject "iOSProject" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E5156142264A2549007C6907 /* Debug */,
+				E5156143264A2549007C6907 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E5156144264A2549007C6907 /* Build configuration list for PBXNativeTarget "iOSProject" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E5156145264A2549007C6907 /* Debug */,
+				E5156146264A2549007C6907 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E5156123264A2547007C6907 /* Project object */;
+}

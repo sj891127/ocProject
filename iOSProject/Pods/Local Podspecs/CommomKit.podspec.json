@@ -1,0 +1,25 @@
+{
+  "name": "CommomKit",
+  "version": "0.0.1",
+  "homepage": "http://gitlab.pnlyy.com/shenjie/CommomKit",
+  "summary": "A short description of CommomKit.",
+  "source": {
+    "git": "http://gitlab.pnlyy.com/shenjie/CommomKit",
+    "tag": "0.0.1"
+  },
+  "source_files": [
+    "CommomKit",
+    "CommomKit/**/*.{h,m}"
+  ],
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "shenjie": "466833215@qq.com"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "requires_arc": true
+}

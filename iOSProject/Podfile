@@ -1,0 +1,43 @@
+platform:ios, "11.0"
+use_frameworks!
+inhibit_all_warnings!
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['EXPANDED_CODE_SIGN_IDENTITY'] = ""
+      config.build_settings['CODE_SIGNING_REQUIRED'] = "NO"
+      config.build_settings['CODE_SIGNING_ALLOWED'] = "NO"
+      config.build_settings['ENABLE_BITCODE'] ='NO'
+    end
+  end
+end
+
+def shared_pods
+  flutter_application_path = '../flutter_app/'
+      load File.join(flutter_application_path, '.ios', 'Flutter', 'podhelper.rb')
+
+  pod 'AFNetworking'
+  pod 'SDWebImage'
+  pod 'Masonry'
+  pod 'MJRefresh'
+  pod 'YYKit'
+  pod 'ReactiveObjC'
+  pod 'Bugly'
+  pod "Qiniu"
+  pod 'IQKeyboardManager'
+  pod 'Toast'
+  pod 'AliyunOSSiOS'
+  pod 'TZImagePickerController'
+  pod 'UMCCommon'
+  pod 'UMCShare/Social/WeChat'
+  pod 'GTSDK'
+  pod 'CocoaLumberjack' 
+  pod 'MBProgressHUD'
+  pod 'CommomKit', :path => '../CommomKit'
+  install_all_flutter_pods(flutter_application_path)
+end
+target 'iOSProject' do
+	shared_pods
+end
+

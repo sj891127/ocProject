@@ -1,0 +1,6 @@
+framework module CommomKit {
+  umbrella header "CommomKit-umbrella.h"
+
+  export *
+  module * { export * }
+}
